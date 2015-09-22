@@ -10,8 +10,8 @@ A List
 
 The Use of Preformatted Text Blocks for Fun and Profit
 ------------------------------------------------------
-::
-    ▲
+How to Triforce::
+     ▲
     ▲ ▲
 
 ***I DID IT MOM***
