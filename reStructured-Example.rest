@@ -8,10 +8,6 @@ A List
   + God Damn am I having Such Fun
   + :+1: 
 
-The Use of Preformatted Text Blocks for Fun and Profit
-------------------------------------------------------
-How to Triforce::
-     ▲
-    ▲ ▲
-
-***I DID IT MOM***
+**BOLD**
+*ITALICS*
+***BOLD ITALICS???***
