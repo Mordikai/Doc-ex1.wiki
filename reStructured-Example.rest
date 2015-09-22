@@ -12,6 +12,6 @@ The Use of Preformatted Text Blocks for Fun and Profit
 ------------------------------------------------------
 ::
     ▲
-   ▲ ▲
+    ▲ ▲
 
 ***I DID IT MOM***
